@@ -8,14 +8,6 @@
     Senior Java Full Stack Developer in Bengaluru with 7+ years of experience building scalable, event-driven web applications with Spring Boot, React and Kafka.
 </p>
 
-## 👨‍💻 About Me
-
-- 💼 Custom Software Engineering Specialist at **Accenture** (2022 to present), previously System Engineer at **TCS** (2019 to 2022)
-- ⚙️ Building reactive services with Spring WebFlux and event pipelines on Kafka
-- 🤖 Exploring AI: RAG and agentic apps with Claude, Gemini and Vertex AI
-- 🎓 B.E. in Computer Science
-- 🌐 More about me at [nikhilamin.com](https://nikhilamin.com/)
-
 ## 🛠️ Skills
 
 ### Backend

@@ -33,9 +33,9 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-    <img alt="Github" width="500px" src="https://github-readme-stats.vercel.app/api?username=nikhil-amin&count_private=true&show_icons=true&custom_title=Github&theme=algolia&bg_color=0,000000,130F40&layout=compact&border_radius=8"/> 
+    <img alt="Github" width="500px" src="https://github-stats-extended.vercel.app/api?username=nikhil-amin&count_private=true&show_icons=true&custom_title=Github&theme=algolia&bg_color=0,000000,130F40&layout=compact&border_radius=8"/> 
     <br>
-    <img alt="MostUsedLanguages" width="500px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikhil-amin&count_private=true&theme=algolia&bg_color=0,000000,130F40&layout=compact&border_radius=8&langs_count=20"/>
+    <img alt="MostUsedLanguages" width="500px" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nikhil-amin&count_private=true&theme=algolia&bg_color=0,000000,130F40&layout=compact&border_radius=8&langs_count=20"/>
     <br>
     <img src="https://komarev.com/ghpvc/?username=nikhil-amin8&label=Profile%20views&color=0e75b6&style=plastic" alt="nikhil-amin" />
 </p>

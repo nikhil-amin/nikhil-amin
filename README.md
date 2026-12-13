@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-    Senior Java Full Stack Developer in Bengaluru with 7+ years of experience building scalable, event-driven web applications with Spring Boot, React and Kafka.
+    Welcome to my corner of GitHub. Have a look around, and if anything here catches your eye, I would love to hear from you.
 </p>
 
 ## 🛠️ Skills

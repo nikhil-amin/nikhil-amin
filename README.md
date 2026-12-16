@@ -83,4 +83,7 @@
     <a href="https://nikhilamin.com/">
         <img alt="Website" src="https://img.shields.io/badge/nikhilamin.com-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" />
     </a>
+    <a href="https://tacticalhacker.github.io/">
+        <img alt="Tactical Hacker" src="https://img.shields.io/badge/Tactical_Hacker-1C1917?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MjQiIGhlaWdodD0iNTQ0IiB2aWV3Qm94PSI4IDQgMjA2IDEzNiI+PHBhdGggZD0iTTIwLDEwIEg1OCBMNjYsMTggSDEwMCBMMTA4LDEwIEgxMjggUTEzNCwxMCAxMzQsMTYgVjM0IFExMzQsNDAgMTI4LDQwIEg4MCBWMTI4IFE4MCwxMzQgNzQsMTM0IEg2MiBRNTYsMTM0IDU2LDEyOCBWNDAgSDM0IFY1MiBRMzQsNTggMjgsNTggSDIwIFExNCw1OCAxNCw1MiBWMTYgUTE0LDEwIDIwLDEwIFoiIGZpbGw9IiNGQUY5RjYiLz48cGF0aCBkPSJNOTIsNTIgSDEwMCBRMTA2LDUyIDEwNiw1OCBWNzYgSDE0OCBWOTYgSDEwNiBWMTI4IFExMDYsMTM0IDEwMCwxMzQgSDkyIFE4NiwxMzQgODYsMTI4IFY1OCBRODYsNTIgOTIsNTIgWiIgZmlsbD0iI0ZBRjlGNiIvPjxwYXRoIGQ9Ik0xNTgsMTAgSDIwMiBRMjA4LDEwIDIwOCwxNiBWMTI4IFEyMDgsMTM0IDIwMiwxMzQgSDE1NCBRMTQ4LDEzNCAxNDgsMTI4IFYyMCBaIiBmaWxsPSIjRjk3MzE2Ii8+PHJlY3QgeD0iMTYyIiB5PSIyNCIgd2lkdGg9IjMyIiBoZWlnaHQ9IjUiIHJ4PSIyLjUiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB4PSIxNjIiIHk9IjM1IiB3aWR0aD0iMzIiIGhlaWdodD0iNSIgcng9IjIuNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE2OCIgY3k9IjY0IiByPSI2LjUiIGZpbGw9IiMxQzE5MTciLz48Y2lyY2xlIGN4PSIxODgiIGN5PSI2NCIgcj0iNi41IiBmaWxsPSIjMUMxOTE3Ii8+PGNpcmNsZSBjeD0iMTk4IiBjeT0iMTI0IiByPSI0IiBmaWxsPSIjMTBCOTgxIi8+PC9zdmc+Cg==" />
+    </a>
 </p>
